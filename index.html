@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mtv-epg</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #151516;
+      --card: #1c1c1e;
+      --input-bg: #2c2c2e;
+      --active-bg: #3a3a3c;
+      --border: #38383a;
+      --text: #f5f5f7;
+      --muted: #8e8e93;
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Google Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    html {
+      overflow-y: scroll;
+      scrollbar-gutter: stable;
+    }
+
+    *::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+
+    *::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    *::-webkit-scrollbar-thumb {
+      background: var(--border);
+      border-radius: 9999px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    header a {
+      font-size: 13px;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    header a:hover {
+      color: var(--text);
+    }
+
+    main {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 24px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Compact top bar: country tabs + XML URL copy */
+    .epg-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .tabs {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 3px;
+      border-radius: var(--radius);
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .tab {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .tab:hover {
+      color: var(--text);
+    }
+
+    .tab.active {
+      background: var(--active-bg);
+      color: #ffffff;
+    }
+
+    .url-box {
+      flex: 1;
+      min-width: 260px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 4px 4px 4px 12px;
+    }
+
+    .url-text {
+      flex: 1;
+      min-width: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .copy-btn {
+      background: var(--text);
+      color: var(--bg);
+      border: none;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: opacity 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      opacity: 0.9;
+    }
+
+    /* Search & counter row */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .search-input {
+      width: 100%;
+      max-width: 320px;
+      background: var(--input-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+      padding: 8px 12px;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .search-input::placeholder {
+      color: var(--muted);
+    }
+
+    .search-input:focus {
+      border-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .count {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Compact horizontal channel rows */
+    .channels-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 8px;
+    }
+
+    .channels-grid.fade-in {
+      animation: fadeIn 0.22s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    .channel-row {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      text-align: left;
+      color: inherit;
+      font-family: inherit;
+      min-width: 0;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .channel-row:hover {
+      border-color: rgba(255, 255, 255, 0.25);
+      background: #222224;
+    }
+
+    .channel-row.copied {
+      border-color: var(--text);
+    }
+
+    .logo-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 6px;
+      background: #101011;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .logo-box img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .logo-fallback {
+      font-size: 9px;
+      font-weight: 600;
+      color: var(--text);
+      text-align: center;
+      line-height: 1.15;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      word-break: break-word;
+    }
+
+    .info {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .name {
+      font-size: 13px;
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .meta {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .pid {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10.5px;
+      color: var(--muted);
+    }
+
+    .channel-row.copied .pid {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 36px 16px;
+      font-size: 13px;
+      color: var(--muted);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <span class="brand">mtv-epg</span>
+    <a href="https://github.com/deyvvi/mtv-epg" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </header>
+
+  <main>
+    <div class="epg-bar">
+      <div class="tabs" id="country-tabs"></div>
+      <div class="url-box">
+        <span class="url-text" id="xml-url"></span>
+        <button type="button" class="copy-btn" id="copy-xml-btn">Copiar XML</button>
+      </div>
+    </div>
+
+    <div class="filter-row">
+      <input
+        type="text"
+        id="search-input"
+        class="search-input"
+        placeholder="Buscar canal, número o tvg-id..."
+        autocomplete="off"
+      />
+      <span class="count" id="channels-count">Cargando...</span>
+    </div>
+
+    <div class="channels-grid" id="channels-grid"></div>
+  </main>
+
+  <script>
+    const BASE_URL = "https://deyvvi.github.io/mtv-epg";
+
+    const COUNTRIES = [
+      { code: "PE", name: "Perú" },
+      { code: "AR", name: "Argentina" },
+      { code: "CO", name: "Colombia" },
+      { code: "CL", name: "Chile" },
+    ];
+
+    const cache = new Map();
+    let activeCountry = "PE";
+    let currentChannels = [];
+
+    const tabsEl = document.getElementById("country-tabs");
+    const xmlUrlEl = document.getElementById("xml-url");
+    const copyXmlBtn = document.getElementById("copy-xml-btn");
+    const searchEl = document.getElementById("search-input");
+    const countEl = document.getElementById("channels-count");
+    const gridEl = document.getElementById("channels-grid");
+
+    function copyText(text, done) {
+      navigator.clipboard.writeText(text).then(done).catch(console.error);
+    }
+
+    function updateXmlBar() {
+      xmlUrlEl.textContent = `${BASE_URL}/${activeCountry}.xml`;
+    }
+
+    function renderTabs() {
+      tabsEl.innerHTML = "";
+      COUNTRIES.forEach((c) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `tab${c.code === activeCountry ? " active" : ""}`;
+        btn.textContent = c.code;
+        btn.title = c.name;
+        btn.addEventListener("click", () => {
+          if (activeCountry === c.code) return;
+          activeCountry = c.code;
+          updateXmlBar();
+          renderTabs();
+          loadCountry(c.code);
+        });
+        tabsEl.appendChild(btn);
+      });
+    }
+
+    function fallbackEl(name) {
+      const span = document.createElement("span");
+      span.className = "logo-fallback";
+      span.textContent = name;
+      return span;
+    }
+
+    function renderChannels() {
+      const q = searchEl.value.trim().toLowerCase();
+      const filtered = q
+        ? currentChannels.filter(
+            (ch) =>
+              ch.name.toLowerCase().includes(q) ||
+              ch.pid.toLowerCase().includes(q) ||
+              String(ch.number).includes(q)
+          )
+        : currentChannels;
+
+      countEl.textContent = `${filtered.length} de ${currentChannels.length} canales · Click para copiar tvg-id`;
+      gridEl.innerHTML = "";
+
+      if (filtered.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "empty";
+        empty.textContent = "Sin resultados.";
+        gridEl.appendChild(empty);
+        return;
+      }
+
+      const frag = document.createDocumentFragment();
+      filtered.forEach((ch) => {
+        const row = document.createElement("button");
+        row.type = "button";
+        row.className = "channel-row";
+        row.title = `Copiar ${ch.pid}`;
+
+        const box = document.createElement("div");
+        box.className = "logo-box";
+
+        if (ch.logo) {
+          const img = document.createElement("img");
+          img.src = ch.logo;
+          img.alt = ch.name;
+          img.loading = "lazy";
+          img.addEventListener("error", () => {
+            box.innerHTML = "";
+            box.appendChild(fallbackEl(ch.name));
+          });
+          box.appendChild(img);
+        } else {
+          box.appendChild(fallbackEl(ch.name));
+        }
+
+        const info = document.createElement("div");
+        info.className = "info";
+
+        const name = document.createElement("div");
+        name.className = "name";
+        name.textContent = ch.name;
+
+        const meta = document.createElement("div");
+        meta.className = "meta";
+
+        if (ch.number !== "") {
+          const num = document.createElement("span");
+          num.textContent = `#${ch.number}`;
+          meta.appendChild(num);
+        }
+
+        const pid = document.createElement("span");
+        pid.className = "pid";
+        pid.textContent = ch.pid;
+        meta.appendChild(pid);
+
+        info.appendChild(name);
+        info.appendChild(meta);
+        row.appendChild(box);
+        row.appendChild(info);
+
+        row.addEventListener("click", () => {
+          copyText(ch.pid, () => {
+            row.classList.add("copied");
+            pid.textContent = "Copiado";
+            setTimeout(() => {
+              row.classList.remove("copied");
+              pid.textContent = ch.pid;
+            }, 1200);
+          });
+        });
+
+        frag.appendChild(row);
+      });
+
+      gridEl.appendChild(frag);
+    }
+
+    function triggerFade() {
+      gridEl.classList.remove("fade-in");
+      void gridEl.offsetWidth;
+      gridEl.classList.add("fade-in");
+    }
+
+    async function loadCountry(code) {
+      if (cache.has(code)) {
+        currentChannels = cache.get(code);
+        renderChannels();
+        triggerFade();
+        return;
+      }
+
+      countEl.textContent = "Cargando...";
+      gridEl.innerHTML = '<div class="empty">Cargando canales...</div>';
+
+      try {
+        const res = await fetch(`./channels/${code}.json`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        const list = (data.userChannels || [])
+          .filter((ch) => ch.pid)
+          .map((ch) => ({
+            pid: ch.pid,
+            name: ch.callLetter || ch.pid,
+            number: ch.channelNumber ?? ch.channelMapNumber ?? "",
+            logo: ch.image && ch.image.url ? ch.image.url : null,
+          }));
+        cache.set(code, list);
+        currentChannels = list;
+        renderChannels();
+        triggerFade();
+      } catch (err) {
+        countEl.textContent = "Error";
+        gridEl.innerHTML = `<div class="empty">No se pudo cargar ./channels/${code}.json (${err.message}).</div>`;
+      }
+    }
+
+    copyXmlBtn.addEventListener("click", () => {
+      copyText(xmlUrlEl.textContent, () => {
+        copyXmlBtn.textContent = "Copiado";
+        setTimeout(() => {
+          copyXmlBtn.textContent = "Copiar XML";
+        }, 1400);
+      });
+    });
+
+    searchEl.addEventListener("input", renderChannels);
+
+    updateXmlBar();
+    renderTabs();
+    loadCountry(activeCountry);
+  </script>
+</body>
+
+</html>

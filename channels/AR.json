@@ -1,0 +1,1586 @@
+{
+    "userChannels": [
+        {
+            "pid": "LCH3339",
+            "callLetter": "America TV",
+            "channelNumber": 2,
+            "channelMapNumber": 2,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/07/10/7101319_25A34BE6DD68A865.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3075",
+            "callLetter": "TV Publica",
+            "channelNumber": 7,
+            "channelMapNumber": 7,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/08/55/8553068_D6D158BB68912AE8.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3077",
+            "callLetter": "Canal 9",
+            "channelNumber": 9,
+            "channelMapNumber": 9,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/38/6381804_2B15D05A9936E534.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3346",
+            "callLetter": "Telefe",
+            "channelNumber": 11,
+            "channelMapNumber": 11,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/38/6381808_4A544D899561B19D.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3337",
+            "callLetter": "El Trece",
+            "channelNumber": 13,
+            "channelMapNumber": 13,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/38/6381832_BC3954CFDB137829.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3983",
+            "callLetter": "Net Tv",
+            "channelNumber": 15,
+            "channelMapNumber": 15,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/38/6381833_5B3C4F58AE6E0677.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3338",
+            "callLetter": "TN",
+            "channelNumber": 100,
+            "channelMapNumber": 100,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6400308_5A6EF6EEE65C4E00.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3267",
+            "callLetter": "Nación",
+            "channelNumber": 101,
+            "channelMapNumber": 101,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6400309_9F0118DA586C4A47.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3340",
+            "callLetter": "C5N",
+            "channelNumber": 102,
+            "channelMapNumber": 102,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6400310_3E09964137D82DD8.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH6358",
+            "callLetter": "Canal 26",
+            "channelNumber": 103,
+            "channelMapNumber": 103,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/15/84/15847196_4FA744452D8FB1D2.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3079",
+            "callLetter": "Cronica TV",
+            "channelNumber": 104,
+            "channelMapNumber": 104,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6400315_E8922F54D15F9CFF.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3805",
+            "callLetter": "A24",
+            "channelNumber": 105,
+            "channelMapNumber": 105,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/21/66/21666925_39DA9616B22B127B.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH6467",
+            "callLetter": "Argentina 12",
+            "channelNumber": 106,
+            "channelMapNumber": 106,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/03/23039874_55A07668969359F8.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH6601",
+            "callLetter": "Canal de la Ciudad",
+            "channelNumber": 107,
+            "channelMapNumber": 107,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/17/92/17925927_FAADA89EEF849956.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH7304",
+            "callLetter": "KZO",
+            "channelNumber": 108,
+            "channelMapNumber": 108,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/19/28193308_5A486501B1881313.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH7307",
+            "callLetter": "MIX TV",
+            "channelNumber": 109,
+            "channelMapNumber": 109,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/19/28193307_47989CB894036901.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3175",
+            "callLetter": "ESPN HD",
+            "channelNumber": 200,
+            "channelMapNumber": 200,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/38/6383309_6BDEDCF4D8E84A20.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3125",
+            "callLetter": "ESPN 2 HD",
+            "channelNumber": 201,
+            "channelMapNumber": 201,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/38/6383310_007CE9E18A928D1C.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3124",
+            "callLetter": "ESPN 3 HD",
+            "channelNumber": 202,
+            "channelMapNumber": 202,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/38/6383311_78D38321059792D4.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3179",
+            "callLetter": "ESPN 4",
+            "channelNumber": 203,
+            "channelMapNumber": 203,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea10/IMAGES/00/10/11/10113696_046392A4A17B42D1.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3280",
+            "callLetter": "Fox Sports HD",
+            "channelNumber": 204,
+            "channelMapNumber": 204,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/45/23452524_D9C8C605D20A711B.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3320",
+            "callLetter": "Fox Sports 2",
+            "channelNumber": 205,
+            "channelMapNumber": 205,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/45/23452525_873341F302E2ED04.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3308",
+            "callLetter": "Fox Sports 3",
+            "channelNumber": 206,
+            "channelMapNumber": 206,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/45/23452526_DDB38037CFECE3A1.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3356",
+            "callLetter": "TyC Sports",
+            "channelNumber": 207,
+            "channelMapNumber": 207,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/24/00/24000821_F6916CCA6102C050.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH7247",
+            "callLetter": "TyC Sports 2",
+            "channelNumber": 208,
+            "channelMapNumber": 208,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/24/01/24019521_905B7B6280156A9F.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH7150",
+            "callLetter": "DSports",
+            "channelNumber": 209,
+            "channelMapNumber": 209,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea10/IMAGES/00/23/95/23955578_1ABE8C292E3B8236.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH7151",
+            "callLetter": "DSports 2",
+            "channelNumber": 210,
+            "channelMapNumber": 210,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea10/IMAGES/00/23/95/23955256_D9818CDB920F4C2C.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3266",
+            "callLetter": "Garage",
+            "channelNumber": 211,
+            "channelMapNumber": 211,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6400463_C6FAEB7096D6762E.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3899",
+            "callLetter": "DxTV",
+            "channelNumber": 212,
+            "channelMapNumber": 212,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/08/55/8553086_B6209E2BDA499ED5.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3895",
+            "callLetter": "Discovery Turbo",
+            "channelNumber": 213,
+            "channelMapNumber": 213,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6400496_F73CF76E891B89F0.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH6240",
+            "callLetter": "PX Sports",
+            "channelNumber": 214,
+            "channelMapNumber": 214,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/82/23829220_089739D118F7582D.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3349",
+            "callLetter": "TNT SPORTS",
+            "channelNumber": 250,
+            "channelMapNumber": 250,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/88/19883886_1FA23F7ED286C925.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3281",
+            "callLetter": "ESPN PREMIUM",
+            "channelNumber": 251,
+            "channelMapNumber": 251,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/11/00/11002400_AD584A58C7FE9D78.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3123",
+            "callLetter": "Cinemax",
+            "channelNumber": 300,
+            "channelMapNumber": 300,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6400603_DE0CBB7B732B556A.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3269",
+            "callLetter": "Cinecanal HD",
+            "channelNumber": 301,
+            "channelMapNumber": 301,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/38/6381761_1B6CA9B0AAD15C8F.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3268",
+            "callLetter": "STAR Channel HD",
+            "channelNumber": 302,
+            "channelMapNumber": 302,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/08/35/8355162_9D5F70421EBFB84B.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3351",
+            "callLetter": "TNT",
+            "channelNumber": 305,
+            "channelMapNumber": 305,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/38/6381762_3BCDE7B21593DCAF.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3804",
+            "callLetter": "CineArTV",
+            "channelNumber": 306,
+            "channelMapNumber": 306,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6400731_E128D3642BB30828.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3317",
+            "callLetter": "Space",
+            "channelNumber": 308,
+            "channelMapNumber": 308,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6400745_DED2A560408C223A.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3348",
+            "callLetter": "TCM",
+            "channelNumber": 309,
+            "channelMapNumber": 309,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/31/6310574_FDBA1F86CF41A989.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3358",
+            "callLetter": "USA",
+            "channelNumber": 310,
+            "channelMapNumber": 310,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/17/09/17091545_78A592EDE18A07F3.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3891",
+            "callLetter": "Europa Europa",
+            "channelNumber": 312,
+            "channelMapNumber": 312,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6400751_E41653205B0DF616.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3440",
+            "callLetter": "DHE HD",
+            "channelNumber": 314,
+            "channelMapNumber": 314,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/38/6381763_D30E6D2578217102.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3869",
+            "callLetter": "Volver",
+            "channelNumber": 315,
+            "channelMapNumber": 315,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6400752_0371B287B8F142E7.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3984",
+            "callLetter": "Studio Universal",
+            "channelNumber": 316,
+            "channelMapNumber": 316,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6400877_2A9597A863DAD7FE.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3173",
+            "callLetter": "Warner Channel HD",
+            "channelNumber": 350,
+            "channelMapNumber": 350,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/82/23829226_DC4D47E788EF7311.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH6603",
+            "callLetter": "Adult Swim",
+            "channelNumber": 351,
+            "channelMapNumber": 351,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/17/23/17237717_B1A70FD338292FD7.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3178",
+            "callLetter": "Sony HD",
+            "channelNumber": 352,
+            "channelMapNumber": 352,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402029_63C699E0EA1EFEB6.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3802",
+            "callLetter": "Universal Ar",
+            "channelNumber": 353,
+            "channelMapNumber": 353,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402102_E78633969AA98172.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3321",
+            "callLetter": "FX",
+            "channelNumber": 354,
+            "channelMapNumber": 354,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402129_A027CB53A4AC65D9.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3887",
+            "callLetter": "AMC",
+            "channelNumber": 355,
+            "channelMapNumber": 355,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/14/22142231_702CC8ACF6A936F2.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3352",
+            "callLetter": "TNT Series",
+            "channelNumber": 356,
+            "channelMapNumber": 356,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/57/22576764_D63C56B1BC4F26C7.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3177",
+            "callLetter": "AXN HD",
+            "channelNumber": 357,
+            "channelMapNumber": 357,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402156_509AFA5B12D1E5F9.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3900",
+            "callLetter": "Atres Series HD",
+            "channelNumber": 358,
+            "channelMapNumber": 358,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/07/26/7265849_80A656F053F25772.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3078",
+            "callLetter": "Antena3 ARG",
+            "channelNumber": 359,
+            "channelMapNumber": 359,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/21/75/21755383_705984BC2004DF92.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3318",
+            "callLetter": "TNT Novelas",
+            "channelNumber": 360,
+            "channelMapNumber": 360,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/57/22576766_E275A46F7E4C15EF.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3310",
+            "callLetter": "Comedy Central",
+            "channelNumber": 361,
+            "channelMapNumber": 361,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402245_C6769A3F09CF8D21.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3896",
+            "callLetter": "ID Investigation",
+            "channelNumber": 362,
+            "channelMapNumber": 362,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/07/52/7522972_D23BD84A0800ADB3.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3888",
+            "callLetter": "AMC SERIES",
+            "channelNumber": 363,
+            "channelMapNumber": 363,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/88/22882492_C49DBDD6AFC88005.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3993",
+            "callLetter": "Telemundo Arg",
+            "channelNumber": 365,
+            "channelMapNumber": 365,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404400_715F24BDA274C0D1.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3122",
+            "callLetter": "A&E HD",
+            "channelNumber": 366,
+            "channelMapNumber": 366,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402265_9A16CAF7C07017A3.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3119",
+            "callLetter": "HBO HD",
+            "channelNumber": 407,
+            "channelMapNumber": 407,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404165_72D0392FCC660718.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3117",
+            "callLetter": "HBO 2 HD",
+            "channelNumber": 408,
+            "channelMapNumber": 408,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404166_44AAB142C8AA2E73.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3118",
+            "callLetter": "HBO Family HD",
+            "channelNumber": 409,
+            "channelMapNumber": 409,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/08/55/8553111_DD5F4931A18250EE.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3121",
+            "callLetter": "HBO Plus Este",
+            "channelNumber": 410,
+            "channelMapNumber": 410,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404168_D505AFC331359E2E.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3127",
+            "callLetter": "HBO Signature",
+            "channelNumber": 411,
+            "channelMapNumber": 411,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404169_BB5D60FF3E9FC774.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3128",
+            "callLetter": "HBO Mundi",
+            "channelNumber": 412,
+            "channelMapNumber": 412,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/57/6576346_20E15FC6E23A0B4D.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3120",
+            "callLetter": "HBO Xtreme",
+            "channelNumber": 413,
+            "channelMapNumber": 413,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/57/6576353_680306081B40EE38.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3129",
+            "callLetter": "HBOPOP",
+            "channelNumber": 414,
+            "channelMapNumber": 414,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/57/6576553_D50CDAAE95539E82.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3328",
+            "callLetter": "Disney Channel",
+            "channelNumber": 500,
+            "channelMapNumber": 500,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/26/22261223_9FFF9808C0DC737C.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3329",
+            "callLetter": "Disney Jr",
+            "channelNumber": 501,
+            "channelMapNumber": 501,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/54/20544323_5E61E75CEC146AC2.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3363",
+            "callLetter": "Discovery Kids",
+            "channelNumber": 503,
+            "channelMapNumber": 503,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404287_505AB80A6A512184.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH7075",
+            "callLetter": "Plim Plim",
+            "channelNumber": 504,
+            "channelMapNumber": 504,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea10/IMAGES/00/20/94/20940290_7E2D594EFA7210EF.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3270",
+            "callLetter": "Baby TV",
+            "channelNumber": 505,
+            "channelMapNumber": 505,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404289_0FC3658188313098.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3353",
+            "callLetter": "CARTOONITO",
+            "channelNumber": 506,
+            "channelMapNumber": 506,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea10/IMAGES/00/10/11/10113697_F122B11142813549.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3305",
+            "callLetter": "Cartoon Network",
+            "channelNumber": 507,
+            "channelMapNumber": 507,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404291_317D0944FCAE9FC2.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3306",
+            "callLetter": "Nickelodeon",
+            "channelNumber": 508,
+            "channelMapNumber": 508,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/17/01/17017608_4C5D4CC83128FE7B.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3304",
+            "callLetter": "Nick Jr",
+            "channelNumber": 509,
+            "channelMapNumber": 509,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404293_8FA593EEBEDAE2FA.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3071",
+            "callLetter": "Paka Paka",
+            "channelNumber": 510,
+            "channelMapNumber": 510,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/08/55/8552837_25516693D24CBD22.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3990",
+            "callLetter": "Tooncast",
+            "channelNumber": 511,
+            "channelMapNumber": 511,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404296_E5D89B4533D93187.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH5662",
+            "callLetter": "Clan",
+            "channelNumber": 512,
+            "channelMapNumber": 512,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404297_D3595E14CA66DB9C.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3364",
+            "callLetter": "Discovery Channel",
+            "channelNumber": 600,
+            "channelMapNumber": 600,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404318_A08760A31E4E9381.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3950",
+            "callLetter": "Home Garden",
+            "channelNumber": 601,
+            "channelMapNumber": 601,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/50/6502145_B26126E65BFB4AE2.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3980",
+            "callLetter": "Discovery Science",
+            "channelNumber": 602,
+            "channelMapNumber": 602,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/08/61/8615292_8817353627981150.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3988",
+            "callLetter": "Disc. Theater",
+            "channelNumber": 603,
+            "channelMapNumber": 603,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404321_B867B35E2668DC15.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3978",
+            "callLetter": "Disc. World",
+            "channelNumber": 604,
+            "channelMapNumber": 604,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404322_9A34A52DCF8A15B7.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3322",
+            "callLetter": "Nat Geo",
+            "channelNumber": 605,
+            "channelMapNumber": 605,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404323_63237090D01F24CE.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3893",
+            "callLetter": "Animal Planet",
+            "channelNumber": 607,
+            "channelMapNumber": 607,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404328_6EA16AC5A8C8CA82.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3070",
+            "callLetter": "Encuentro",
+            "channelNumber": 608,
+            "channelMapNumber": 608,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/08/55/8553056_3EAD1423B64D4E21.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3176",
+            "callLetter": "History Channel HD",
+            "channelNumber": 609,
+            "channelMapNumber": 609,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/10/55/10556449_1A6D8A2DB98235CD.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3126",
+            "callLetter": "H2 HD",
+            "channelNumber": 610,
+            "channelMapNumber": 610,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/10/55/10556454_1534264D9C0B8BFC.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3890",
+            "callLetter": "Film & Arts",
+            "channelNumber": 611,
+            "channelMapNumber": 611,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404399_02B519116B7DD059.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3894",
+            "callLetter": "Home & Health",
+            "channelNumber": 650,
+            "channelMapNumber": 650,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/82/23829227_1ABDD7FE96002DC3.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3897",
+            "callLetter": "TLC",
+            "channelNumber": 651,
+            "channelMapNumber": 651,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6404405_CD52322046D5E2FB.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3312",
+            "callLetter": "El Gourmet",
+            "channelNumber": 653,
+            "channelMapNumber": 653,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/31/6310593_B6C889B3D6BEB5F2.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3172",
+            "callLetter": "Lifetime HD",
+            "channelNumber": 654,
+            "channelMapNumber": 654,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/07/17/7174958_C8682663671689F2.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3342",
+            "callLetter": "Food Network HD",
+            "channelNumber": 655,
+            "channelMapNumber": 655,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402370_721F7ED3E1D94D33.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3991",
+            "callLetter": "Hola TV",
+            "channelNumber": 658,
+            "channelMapNumber": 658,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402338_F2F85E917E131706.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3361",
+            "callLetter": "Canal A",
+            "channelNumber": 700,
+            "channelMapNumber": 700,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402312_68949CE70680FAF0.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3282",
+            "callLetter": "E Entertainment",
+            "channelNumber": 701,
+            "channelMapNumber": 701,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402311_E32FDB9336BD052C.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3369",
+            "callLetter": "Magazine",
+            "channelNumber": 702,
+            "channelMapNumber": 702,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402313_D9A79EF3E3617BE3.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH6935",
+            "callLetter": "Daystar",
+            "channelNumber": 703,
+            "channelMapNumber": 703,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/18/37/18379887_E38CBE94D50CAFF3.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH7072",
+            "callLetter": "Canal Rural",
+            "channelNumber": 704,
+            "channelMapNumber": 704,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea10/IMAGES/00/20/94/20940288_53AE318A7CE85457.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3303",
+            "callLetter": "MTV",
+            "channelNumber": 750,
+            "channelMapNumber": 750,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/31/6310601_CDA7FB49C0753B8E.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3350",
+            "callLetter": "HTV",
+            "channelNumber": 751,
+            "channelMapNumber": 751,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402303_A33849F933ADA8BD.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3265",
+            "callLetter": "Canal de la Música",
+            "channelNumber": 752,
+            "channelMapNumber": 752,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402302_A6E252AADDC22E7C.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3868",
+            "callLetter": "Quiero",
+            "channelNumber": 753,
+            "channelMapNumber": 753,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402301_14F161C61FDFC4CC.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3347",
+            "callLetter": "CNN Espanol",
+            "channelNumber": 800,
+            "channelMapNumber": 800,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402293_ED7DBFA4CA85ED1C.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3989",
+            "callLetter": "CNN Int",
+            "channelNumber": 801,
+            "channelMapNumber": 801,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402269_E7AF95BCD440D5F8.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3076",
+            "callLetter": "BBC World News ARG",
+            "channelNumber": 803,
+            "channelMapNumber": 803,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/15/84/15847198_6C5566D38363CFF0.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3341",
+            "callLetter": "TVE",
+            "channelNumber": 804,
+            "channelMapNumber": 804,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402264_186EC7A7F1EE50AC.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3987",
+            "callLetter": "Rai",
+            "channelNumber": 805,
+            "channelMapNumber": 805,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/06/40/6402262_33A4B87EBEB7184B.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        },
+        {
+            "pid": "LCH3998",
+            "callLetter": "F24",
+            "channelNumber": 806,
+            "channelMapNumber": 806,
+            "image": {
+                "type": "Icon",
+                "url": "http://media.gvp.telefonica.com/storageArea0/IMAGES/00/10/55/10556464_3D6C22687C8DF537.png"
+            },
+            "hasPlaylistExperience": false,
+            "isFastChannel": false,
+            "isDolby": false,
+            "isDolbyAtmos": false
+        }
+    ]
+}
