@@ -107,6 +107,16 @@ def optimize_image_url(url, width=1280, height=720):
     )
 
 
+def optimize_logo_url(url, height=250):
+    if not url or "spotlight.cdn.telefonica.com" in url:
+        return url
+    encoded = urllib.parse.quote(url, safe="")
+    return (
+        f"https://spotlight.cdn.telefonica.com/customer/v1/source"
+        f"?image={encoded}&height={height}&resize=RATIO&format=WEBP"
+    )
+
+
 def fetch_schedules(country_code, config, pids_batch, start_ts, end_ts):
     params = {
         "ca_deviceTypes": "null|401",
@@ -188,7 +198,7 @@ def generate_country_epg(country_code, config, now_ts):
                         name_elem = ET.SubElement(ch_elem, "display-name", lang="es")
                         name_elem.text = display_name
                         if fallback.get("icon"):
-                            ET.SubElement(ch_elem, "icon", src=fallback["icon"])
+                            ET.SubElement(ch_elem, "icon", src=optimize_logo_url(fallback["icon"]))
                         added_channels.add(channel_id)
 
                     start_fmt = format_xmltv_time(item.get("Start"))

@@ -385,6 +385,11 @@
     const countEl = document.getElementById("channels-count");
     const gridEl = document.getElementById("channels-grid");
 
+    function optimizeLogoUrl(url) {
+      if (!url || url.includes("spotlight.cdn.telefonica.com")) return url;
+      return `https://spotlight.cdn.telefonica.com/customer/v1/source?image=${encodeURIComponent(url)}&height=250&resize=RATIO&format=WEBP`;
+    }
+
     function copyText(text, done) {
       navigator.clipboard.writeText(text).then(done).catch(console.error);
     }
@@ -535,7 +540,7 @@
             pid: ch.pid,
             name: ch.callLetter || ch.pid,
             number: ch.channelNumber ?? ch.channelMapNumber ?? "",
-            logo: ch.image && ch.image.url ? ch.image.url : null,
+            logo: ch.image && ch.image.url ? optimizeLogoUrl(ch.image.url) : null,
           }));
         cache.set(code, list);
         currentChannels = list;
